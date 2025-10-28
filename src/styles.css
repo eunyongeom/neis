@@ -1,0 +1,72 @@
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.calculator {
+  width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: right;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.display input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 40px;
+  text-align: right;
+}
+
+.result {
+  font-size: 20px;
+  color: #888;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+button {
+  height: 60px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+.operator {
+  background-color: #f0f0f0;
+}
+
+.equal {
+  grid-column: 4;
+  grid-row: 4 / span 2;
+  background-color: #ff9500;
+  color: #fff;
+}
+
+.equal:hover {
+  background-color: #ffa500;
+}
+
+.zero {
+  grid-column: 1 / span 2;
+}
