@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                primary: "#4F46E5",
+                "background-light": "#F9FAFB", 
+                "surface-light": "#FFFFFF",
+                "text-primary": "#111827",
+                "text-secondary": "#4B5563",
+                "border-color": "#D1D5DB"
+              },
+              fontFamily: {
+                display: ["Noto Sans KR", "sans-serif"],
+              },
+              borderRadius: {
+                DEFAULT: "0.5rem",
+              },
+              animation: {
+                shake: 'shake 0.5s cubic-bezier(.36,.07,.19,.97) both',
+              },
+              keyframes: {
+                shake: {
+                  '10%, 90%': { transform: 'translate3d(-1px, 0, 0)' },
+                  '20%, 80%': { transform: 'translate3d(2px, 0, 0)' },
+                  '30%, 50%, 70%': { transform: 'translate3d(-4px, 0, 0)' },
+                  '40%, 60%': { transform: 'translate3d(4px, 0, 0)' },
+                },
+              },
+            },
+          },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light font-display text-text-primary">
+<div class="relative min-h-screen flex items-center justify-center py-6 px-4 sm:px-6 lg:px-8">
+<div class="absolute inset-0">
+<img alt="Two students in uniform with an instructor." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ9xQipk61zQxMi4b0PQo8gXP1mhPj2Thyf-cakaPuFWUgJrywdH7fuEU45pIFNztsmNLBNVokiGjdhVgED6eqWbB_IU0snsD4ESXhQML8xgONndkED5pAj6ePW7mrzV_qUPjWY9J-LkDgxU7b5wdn5VQ50oYJcYEKL7bse9bz8Izk5GEkXqks9PgG4SKwZUgKhB68QTJ2E5y0SW3r46eiXXt4ciZ6BIrxifjH9rICukVYfRWRo9DQs6s75WQazCq1Z4-Ymc2DpnU"/>
+<div class="absolute inset-0 bg-white opacity-50"></div>
+</div>
+<main class="relative z-10 w-full max-w-7xl">
+<div class="bg-surface-light/80 backdrop-blur-lg p-6 lg:p-8 rounded-xl shadow-2xl border border-gray-100">
+<div class="mb-6">
+<h1 class="text-3xl font-bold text-text-primary tracking-tight">Student Profile</h1>
+<p class="mt-1 text-base text-text-secondary">Complete your profile to receive personalized university recommendations.</p>
+</div>
+<form action="#" id="profile-form" method="POST">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-x-8">
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+<div class="md:col-span-2">
+<h2 class="text-lg font-semibold text-text-primary">Personal &amp; Academic</h2>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="age">Age</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="age" name="age" placeholder="Your age" required="" type="number"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="address">Home Address</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="address" name="address" placeholder="e.g., Gangnam-gu, Seoul" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="mbti">MBTI</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="mbti" name="mbti" placeholder="e.g., INFP" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="blood-type">Blood Type</label>
+<select class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary py-2 px-3 shadow-sm focus:border-primary focus:outline-none focus:ring-primary sm:text-sm" id="blood-type" name="blood-type">
+<option value="">Select blood type</option>
+<option>A</option>
+<option>B</option>
+<option>AB</option>
+<option>O</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="school">School</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="school" name="school" placeholder="Your current school" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="grade">Grade</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="grade" name="grade" placeholder="e.g., 11th Grade" required="" type="text"/>
+</div>
+<div class="md:col-span-2 mt-2">
+<h2 class="text-lg font-semibold text-text-primary">Future Goals</h2>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="aspirations">Future Aspirations</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="aspirations" name="aspirations" placeholder="e.g., Doctor, Designer" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-text-secondary" for="major">Desired Major</label>
+<input class="mt-1 block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="major" name="major" placeholder="e.g., Computer Engineering" required="" type="text"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-medium text-text-secondary">Preferred Universities</label>
+<div class="mt-1 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<input class="block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="university1" name="university1" placeholder="1st Choice" required="" type="text"/>
+<input class="block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="university2" name="university2" placeholder="2nd Choice" type="text"/>
+<input class="block w-full rounded-md border-border-color bg-white text-text-primary shadow-sm focus:border-primary focus:ring-primary sm:text-sm" id="university3" name="university3" placeholder="3rd Choice" type="text"/>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1 mt-6 lg:mt-0 flex flex-col">
+<div class="flex justify-between items-center">
+<h2 class="text-lg font-semibold text-text-primary">Attachments</h2>
+</div>
+<div class="flex-grow flex flex-col mt-4 space-y-4">
+<div>
+<label class="relative block w-full cursor-pointer rounded-md border-2 border-dashed border-border-color bg-white p-4 text-center transition-colors hover:border-primary focus-within:outline-none focus-within:ring-2 focus-within:ring-primary focus-within:ring-offset-2" for="file-upload">
+<span class="material-symbols-outlined text-4xl text-gray-400">upload_file</span>
+<span class="mt-2 block text-sm font-medium text-text-secondary">Click to upload or drag and drop</span>
+<input class="sr-only" id="file-upload" multiple="" name="file-upload" type="file"/>
+</label>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between rounded-md border border-border-color bg-white p-3 shadow-sm">
+<div class="flex items-center gap-3 overflow-hidden">
+<span class="material-symbols-outlined text-green-500 flex-shrink-0">check_circle</span>
+<span class="text-sm font-medium text-text-primary truncate">Academic_Transcript.pdf</span>
+</div>
+<div class="flex items-center gap-3 flex-shrink-0">
+<button class="text-primary hover:text-indigo-800 transition-colors" type="button"><span class="material-symbols-outlined align-middle text-xl">visibility</span></button>
+<button class="text-red-500 hover:text-red-700 transition-colors" type="button"><span class="material-symbols-outlined align-middle text-xl">delete</span></button>
+</div>
+</div>
+<div class="flex items-center justify-between rounded-md border border-border-color bg-white p-3 shadow-sm">
+<div class="flex items-center gap-3 overflow-hidden">
+<span class="material-symbols-outlined text-green-500 flex-shrink-0">check_circle</span>
+<span class="text-sm font-medium text-text-primary truncate">Math_Olympiad_Cert.jpg</span>
+</div>
+<div class="flex items-center gap-3 flex-shrink-0">
+<button class="text-primary hover:text-indigo-800 transition-colors" type="button"><span class="material-symbols-outlined align-middle text-xl">visibility</span></button>
+<button class="text-red-500 hover:text-red-700 transition-colors" type="button"><span class="material-symbols-outlined align-middle text-xl">delete</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="group relative flex w-full sm:w-auto justify-center rounded-lg border border-transparent bg-primary py-3 px-8 text-sm font-semibold text-white shadow-lg shadow-indigo-500/30 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-all" id="submit-button" type="submit">
+                        Save Profile
+                    </button>
+</div>
+</form>
+</div>
+</main>
+</div>
+<script>
+    const form = document.getElementById('profile-form');
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        let isFormValid = true;
+        const requiredInputs = form.querySelectorAll('[required]');
+        requiredInputs.forEach(input => {
+            input.classList.remove('animate-shake', 'border-red-500');
+            if (!input.value.trim()) {
+                isFormValid = false;
+                input.classList.add('animate-shake', 'border-red-500');
+                input.addEventListener('animationend', () => {
+                    input.classList.remove('animate-shake');
+                }, { once: true });
+            }
+        });
+        if (isFormValid) {
+            console.log('Form submitted successfully!');
+            alert('Profile submitted!');
+        } else {
+            console.log('Form has validation errors.');
+        }
+    });
+</script>
+
+</body></html>
